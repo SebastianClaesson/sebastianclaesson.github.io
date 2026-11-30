@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Sebastian Claesson</title>
+    <link>https://blog.sebastianclaesson.se/</link>
+    <description>Azure, PowerShell, security and DevOps.</description>
+    <language>en</language>
+    <atom:link href="https://blog.sebastianclaesson.se/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Sun, 29 Mar 2026 08:00:00 +0200</lastBuildDate>
+    <item>
+      <title>Building a Bicep Extension for NetBox</title>
+      <link>https://blog.sebastianclaesson.se/posts/netbox-bicep-extension</link>
+      <guid isPermaLink="true">https://blog.sebastianclaesson.se/posts/netbox-bicep-extension</guid>
+      <pubDate>Sun, 29 Mar 2026 08:00:00 +0200</pubDate>
+      <category>IaC</category>
+      <description>Declaring NetBox infrastructure as code with a custom Bicep extension. 57 resource types, idempotent deployments, and full IntelliSense support.</description>
+    </item>
+    <item>
+      <title>Starting the Uppsala Azure User Group</title>
+      <link>https://blog.sebastianclaesson.se/posts/uppsala-azure-user-group</link>
+      <guid isPermaLink="true">https://blog.sebastianclaesson.se/posts/uppsala-azure-user-group</guid>
+      <pubDate>Sat, 28 Mar 2026 08:00:00 +0100</pubDate>
+      <category>Community</category>
+      <description>We finally did it. Launching UAUG together with Björn Sundling, a free community for Azure enthusiasts in Uppsala.</description>
+    </item>
+    <item>
+      <title>Generating Azure Policies with Claude AI</title>
+      <link>https://blog.sebastianclaesson.se/posts/azure-policy-generation-with-claude</link>
+      <guid isPermaLink="true">https://blog.sebastianclaesson.se/posts/azure-policy-generation-with-claude</guid>
+      <pubDate>Fri, 13 Mar 2026 08:00:00 +0100</pubDate>
+      <category>Azure Policy</category>
+      <description>Using Claude AI to generate custom Azure Policies for MySQL Flexible Server and 38 resource-specific diagnostic settings. A week of work done in 2 hours.</description>
+    </item>
+    <item>
+      <title>Contributing Azure DevOps Security Tests to Maester</title>
+      <link>https://blog.sebastianclaesson.se/posts/maester-azure-devops-tests</link>
+      <guid isPermaLink="true">https://blog.sebastianclaesson.se/posts/maester-azure-devops-tests</guid>
+      <pubDate>Thu, 15 Jan 2026 08:00:00 +0100</pubDate>
+      <category>Security</category>
+      <description>Building 37 Azure DevOps security tests for Maester, covering authentication, pipeline security, token management and audit logging.</description>
+    </item>
+    <item>
+      <title>Migrating My Blog from Jekyll to Pure Static HTML</title>
+      <link>https://blog.sebastianclaesson.se/posts/migrating-from-jekyll-to-static-html</link>
+      <guid isPermaLink="true">https://blog.sebastianclaesson.se/posts/migrating-from-jekyll-to-static-html</guid>
+      <pubDate>Sat, 20 Dec 2025 08:00:00 +0100</pubDate>
+      <category>Blog</category>
+      <description>How I replaced my Jekyll/Chirpy blog with a zero-dependency static site using Claude Code in a single session.</description>
+    </item>
+    <item>
+      <title>Nordic Integration Summit</title>
+      <link>https://blog.sebastianclaesson.se/posts/nordic-integration-summit</link>
+      <guid isPermaLink="true">https://blog.sebastianclaesson.se/posts/nordic-integration-summit</guid>
+      <pubDate>Thu, 24 Oct 2024 08:00:00 +0200</pubDate>
+      <category>Public Speaking</category>
+      <description>First public session that I have held! Attended NIS24 and ended up presenting our Subscription Vending work on short notice.</description>
+    </item>
+    <item>
+      <title>Subscription Vending</title>
+      <link>https://blog.sebastianclaesson.se/posts/subscription-vending</link>
+      <guid isPermaLink="true">https://blog.sebastianclaesson.se/posts/subscription-vending</guid>
+      <pubDate>Sun, 06 Oct 2024 08:00:00 +0200</pubDate>
+      <category>Subscription Vending</category>
+      <description>Guide for Azure Landing Zones subscription vending. Setting up EA role assignments, workload identities and Azure DevOps automation.</description>
+    </item>
+    <item>
+      <title>Azure Billing Role Assignments</title>
+      <link>https://blog.sebastianclaesson.se/posts/azure-billing-role-assignment</link>
+      <guid isPermaLink="true">https://blog.sebastianclaesson.se/posts/azure-billing-role-assignment</guid>
+      <pubDate>Tue, 30 Apr 2024 08:00:00 +0200</pubDate>
+      <category>Azure Billing</category>
+      <description>PowerShell tooling for managing Azure EA billing role assignments using the preview billing APIs for subscription vending automation.</description>
+    </item>
+    <item>
+      <title>Azure Policy to Tear Down Environments</title>
+      <link>https://blog.sebastianclaesson.se/posts/azure-policy-tear-down</link>
+      <guid isPermaLink="true">https://blog.sebastianclaesson.se/posts/azure-policy-tear-down</guid>
+      <pubDate>Tue, 04 Apr 2023 08:00:00 +0200</pubDate>
+      <category>Security</category>
+      <description>What happens when Azure Policy is misconfigured with malicious intent? Exploring DeployIfNotExists in Complete mode and other attack scenarios.</description>
+    </item>
+    <item>
+      <title>Azure AD Cross-tenant Collaboration / VNET Peering</title>
+      <link>https://blog.sebastianclaesson.se/posts/azure-cross-tenant-collaboration</link>
+      <guid isPermaLink="true">https://blog.sebastianclaesson.se/posts/azure-cross-tenant-collaboration</guid>
+      <pubDate>Mon, 03 Apr 2023 08:00:00 +0200</pubDate>
+      <category>Cross-tenant</category>
+      <description>Setting up and detecting cross-tenant virtual network peerings, B2B collaboration, and how to protect your organization.</description>
+    </item>
+    <item>
+      <title>Azure DevOps Pipeline Agent Extension (Ubuntu) - Behind a Web Proxy</title>
+      <link>https://blog.sebastianclaesson.se/posts/azure-devops-extension-linux</link>
+      <guid isPermaLink="true">https://blog.sebastianclaesson.se/posts/azure-devops-extension-linux</guid>
+      <pubDate>Tue, 08 Nov 2022 08:00:00 +0100</pubDate>
+      <category>Azure DevOps</category>
+      <description>Deep-dive into making the Azure DevOps VM Extension work behind an unauthenticated web proxy on Ubuntu, including the extension internals.</description>
+    </item>
+    <item>
+      <title>Azure DevOps Pipeline Output - Colored with ANSI</title>
+      <link>https://blog.sebastianclaesson.se/posts/azure-devops-colored-output</link>
+      <guid isPermaLink="true">https://blog.sebastianclaesson.se/posts/azure-devops-colored-output</guid>
+      <pubDate>Sat, 03 Sep 2022 08:00:00 +0200</pubDate>
+      <category>Azure DevOps</category>
+      <description>How to produce colored output in Azure DevOps pipelines using ANSI escape codes for human-readable what-if deployments.</description>
+    </item>
+    <item>
+      <title>PowerShell Azure Function - Managed Identity &amp; Triggers/Bindings</title>
+      <link>https://blog.sebastianclaesson.se/posts/azure-functions</link>
+      <guid isPermaLink="true">https://blog.sebastianclaesson.se/posts/azure-functions</guid>
+      <pubDate>Thu, 11 Aug 2022 08:00:00 +0200</pubDate>
+      <category>Function App</category>
+      <description>Building Azure Functions with PowerShell using managed identity, storage queue triggers and SendGrid output bindings.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,12 +1,6 @@
-// Theme: apply saved preference before paint
-(function() {
-  const saved = localStorage.getItem('theme');
-  if (saved) {
-    document.documentElement.setAttribute('data-theme', saved);
-  }
-})();
+// The saved theme is applied by an inline script in each page's <head>, so it
+// takes effect before first paint.
 
-// Mobile nav toggle
 document.addEventListener('DOMContentLoaded', () => {
 
   // Theme toggle
@@ -18,9 +12,15 @@ document.addEventListener('DOMContentLoaded', () => {
         (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
       const next = isDark ? 'light' : 'dark';
       document.documentElement.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
+      try {
+        localStorage.setItem('theme', next);
+      } catch (e) {
+        // Storage blocked: the theme still switches, it just isn't remembered.
+      }
     });
   }
+
+  // Mobile nav toggle
   const toggle = document.querySelector('.nav-toggle');
   const menu = document.querySelector('.nav-menu');
 

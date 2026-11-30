@@ -18,6 +18,13 @@ Static blog hosted on GitHub Pages at blog.sebastianclaesson.se. Pure HTML/CSS/J
 3. Add a card to `index.html` in date order (newest first)
 4. For drafts: add `class="draft-post"` and `style="display:none;"` to the card, with a DRAFT badge
 5. Update `sitemap.xml` with the new URL
+6. Add an `<item>` to the top of `feed.xml` (RSS) with title, link, guid, pubDate, category and description. Skip for drafts.
+
+## Page head
+Every page's `<head>` must keep the RSS `<link rel="alternate">` and the inline theme script right after the viewport meta. The script applies the saved theme before first paint, so it must stay inline and above the stylesheets.
+
+## Old Jekyll site
+The previous Jekyll (Chirpy) site registered a caching service worker. `sw.js` at the root replaces it with one that clears its caches and unregisters itself. Do not delete `sw.js`, and do not reuse that path for a new service worker. The PascalCase files under `posts/`, plus `about/`, `categories/`, `tags/` and `archives/`, are redirects from old URLs and must stay.
 
 ## Nav bar consistency
 Every page must have the same nav icons: GitHub, LinkedIn, Twitter/X, Uppsala Azure User Group, theme toggle. When adding new pages, copy the full nav from an existing page.
